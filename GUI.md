@@ -48,3 +48,8 @@ Lists all the songs in the album even if the visible list is filtered. The short
 Saves the current queue (if any) to the database. First you need to give a name to the queue - the default suggestion includes the date according to the system locale and a text *"Queue: Default"*:  
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_queue_dialog_1.jpg)  
 After accepting or rejecting the save queue dialog there is no other user interaction.
+
+### Load saved queue
+This menu opens a *Saved queues* dialog which has all the queue snapshots from all the albums listed and this is also a management interface for the saved queues:  
+![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_queue_dialog_saved_1.jpg)  
+A queue snapshot can be loaded or appended with any album discarding the missing files of course.   This dialog also provides access to edit the saved queue snapshots, delete, load, import, export and append them on the current queue.
