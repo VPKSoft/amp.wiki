@@ -32,3 +32,8 @@ Displays a select file dialog to import a [M3U](https://en.wikipedia.org/wiki/M3
 Creates a new [M3U](https://en.wikipedia.org/wiki/M3U) *.m3u* or *.m3u8* ([UTF-8](https://en.wikipedia.org/wiki/UTF-8)) playlist file from the current album.
 
 #### Settings
+Opens the [[Settings|Program settings]] dialog.
+
+#### Song information
+Displays information of the selected music file. None of the data is editable. A sample of the dialog:  
+![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_song_info_dialog_1.jpg)
