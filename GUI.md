@@ -46,4 +46,5 @@ Lists all the songs in the album even if the visible list is filtered. The short
 
 ### Save queue
 Saves the current queue (if any) to the database. First you need to give a name to the queue - the default suggestion includes the date according to the system locale and a text *"Queue: Default"*:  
-![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_queue_dialog_1.jpg)
+![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_queue_dialog_1.jpg)  
+After accepting or rejecting the save queue dialog there is no other user interaction.
