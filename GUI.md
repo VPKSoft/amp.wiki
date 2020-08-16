@@ -31,9 +31,18 @@ Displays a select file dialog to import a [M3U](https://en.wikipedia.org/wiki/M3
 #### Export current album
 Creates a new [M3U](https://en.wikipedia.org/wiki/M3U) *.m3u* or *.m3u8* ([UTF-8](https://en.wikipedia.org/wiki/UTF-8)) playlist file from the current album.
 
-#### Settings
+### Settings
 Opens the [[Settings|Program settings]] dialog.
 
-#### Song information
+### Song information
 Displays information of the selected music file. None of the data is editable. A sample of the dialog:  
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_song_info_dialog_1.jpg)
+
+### Show all songs
+Lists all the songs in the album even if the visible list is filtered. The shortcut key is <kbd>F9</kbd>.
+
+## Queue menu
+![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_queue_menu_1.jpg)
+
+### Save queue
+Saves the current queue (if any) to the database. First you need to give a name to the queue - the default suggestion includes the date according to the system locale and a text *"Queue: Default"*:  
