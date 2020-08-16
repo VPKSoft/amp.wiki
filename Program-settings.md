@@ -42,4 +42,7 @@ The *Visualization size of the main window area* indicates a percentage of how m
 The memory buffering setting allows music files to be loaded directly in the memory to prevent audio stutter when the system is having a high level of disk I/O operations ongoing. The memory limit can be defined by the user.
 
 ### Stack queue
-The stack queue is sort of a party saver in case there is music queued and the queue runs out 🥳 The stack queue keeps pushing the played song to the back of the queue. In case the *Randomize stack from top (percent)* is set above zero the queue keeps on randomizing it self with the given percentage amount from the bottom of the stack each time a new song starts playing. Sample picture:
+The stack queue is sort of a party saver in case there is music queued and the queue runs out 🥳 The stack queue keeps pushing the played song to the back of the queue. In case the *Randomize stack from top (percent)* is set above zero the queue keeps on randomizing it self with the given percentage amount from the bottom of the stack each time a new song starts playing. Sample picture:  
+![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/random_percentage_1.jpg)
+
+**That is all for the settings for now...**
