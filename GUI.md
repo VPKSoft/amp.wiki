@@ -27,3 +27,8 @@ Displays a select file dialog to import a [M3U](https://en.wikipedia.org/wiki/M3
 
 #### Insert into current album
 Displays a select file dialog to import a [M3U](https://en.wikipedia.org/wiki/M3U) *.m3u* or *.m3u8* ([UTF-8](https://en.wikipedia.org/wiki/UTF-8)) playlist file to the current album.
+
+#### Export current album
+Creates a new [M3U](https://en.wikipedia.org/wiki/M3U) *.m3u* or *.m3u8* ([UTF-8](https://en.wikipedia.org/wiki/UTF-8)) playlist file from the current album.
+
+#### Settings
