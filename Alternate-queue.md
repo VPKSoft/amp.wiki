@@ -1,0 +1,1 @@
+The alternate queue provides an option to create a queue to be saved for future use while listening to music.
