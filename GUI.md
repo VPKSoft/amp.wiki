@@ -10,3 +10,20 @@ Saves the current album with a new name and adds it to the *Album* menu:
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_save_album_as_dialog.jpg)
 
 **NOTE: The albums and the music data is saved into a [SQLite](https://www.sqlite.org/index.html) database, not as files in the files system. The previous album will also be kept.**
+
+### New album
+Creates a new empty album and adds it to the *Album* menu:  
+![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/gui_new_album_dialog.jpg)
+
+### Delete current album
+Deletes the currently selected album. The *Default* album can not be deleted. **NOTE: No files are affected.**
+
+### Select all
+Selects all songs within the list of songs. Also works with <kbd>CTRL</kbd>+<kbd>A</kbd>.
+
+### Playlist (m3u)
+#### Create new album
+Displays a select file dialog to import a [M3U](https://en.wikipedia.org/wiki/M3U) *.m3u* or *.m3u8* ([UTF-8](https://en.wikipedia.org/wiki/UTF-8)) playlist file as a new album.
+
+#### Insert into current album
+Displays a select file dialog to import a [M3U](https://en.wikipedia.org/wiki/M3U) *.m3u* or *.m3u8* ([UTF-8](https://en.wikipedia.org/wiki/UTF-8)) playlist file to the current album.
