@@ -1,4 +1,6 @@
-# The program settings are kept quit simple and minimal as possible. The main settings window with both tabs:  
+# Keep it simple
+*The program settings are kept quit simple and minimal as possible. The main settings window with both tabs:*
+
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/settings_1.jpg) 
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/settings_2.jpg)
 
