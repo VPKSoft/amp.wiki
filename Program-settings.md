@@ -60,4 +60,11 @@ The remote control API is a [RESTful](https://en.wikipedia.org/wiki/Representati
 By default the API is not enabled. The default port for the API is *11316* and once you enable the API the software should respond to query such as this http://localhost:11316/api/ok with an OK message:
 ![image](https://user-images.githubusercontent.com/40712699/114587136-09e19580-9c8e-11eb-9cc0-a85964706a1d.png)
 
+Read more from the [[API definition|API defintion]].
+
+## The file menu on the settings dialog
+There is also a menu in the settings dialog for some not very often used features:
+
+![image](https://user-images.githubusercontent.com/40712699/114589800-b15fc780-9c90-11eb-9239-781a9f16602b.png)
+
 **That is all for the settings for now...**
