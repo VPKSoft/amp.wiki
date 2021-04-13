@@ -14,9 +14,6 @@ There are two options:
 
 Just enable the setting and keep the peace if you wish to do so 😉
 
-### Remote control API
-The remote control API is a [SOAP](https://en.wikipedia.org/wiki/SOAP) web service to allow another software to remote control the playback. This will require some understanding in actual programming and may be used as you wish 😏
-
 ### Latency
 The *latency (ms)* setting should decrease audio stutter with [NAudio](https://github.com/naudio/NAudio).
 
@@ -47,5 +44,8 @@ The memory buffering setting allows music files to be loaded directly in the mem
 ### Stack queue
 The stack queue is sort of a party saver in case there is music queued and the queue runs out 🥳 The stack queue keeps pushing the played song to the back of the queue. In case the *Randomize stack from top (percent)* is set above zero the queue keeps on randomizing it self with the given percentage amount from the bottom of the stack each time a new song starts playing. Sample picture:  
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/random_percentage_1.jpg)
+
+### Remote control API
+The remote control API is a [SOAP](https://en.wikipedia.org/wiki/SOAP) web service to allow another software to remote control the playback. This will require some understanding in actual programming and may be used as you wish 😏
 
 **That is all for the settings for now...**
