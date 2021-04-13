@@ -2,7 +2,7 @@
 *The program settings are kept quit simple and minimal as possible. The main settings window with both tabs:*
 
 ![image](https://user-images.githubusercontent.com/40712699/114491537-71143100-9c1f-11eb-9d4c-4a15b418005c.png)
-![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/settings_2.jpg)
+![image](https://user-images.githubusercontent.com/40712699/114491614-92751d00-9c1f-11eb-8dd5-f0c7dea9df37.png)
 
 ## Main
 ### Quiet hours
