@@ -57,4 +57,7 @@ If the value is set and the song contains no album image the album image display
 ### Remote control API
 The remote control API is a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) web service to allow another software to remote control the playback. This will require some understanding in actual programming and may be used as you wish 😏
 
+By default the API is not enabled. The default port for the API is *11316* and once you enable the API the software should respond to query such as this http://localhost:11316/api/ok with an OK message:
+![image](https://user-images.githubusercontent.com/40712699/114587136-09e19580-9c8e-11eb-9cc0-a85964706a1d.png)
+
 **That is all for the settings for now...**
