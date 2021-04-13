@@ -45,6 +45,11 @@ The memory buffering setting allows music files to be loaded directly in the mem
 The stack queue is sort of a party saver in case there is music queued and the queue runs out 🥳 The stack queue keeps pushing the played song to the back of the queue. In case the *Randomize stack from top (percent)* is set above zero the queue keeps on randomizing it self with the given percentage amount from the bottom of the stack each time a new song starts playing. Sample picture:  
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/random_percentage_1.jpg)
 
+### Display volume settings and points on the UI
+A value indicating whether to display the volume and song rating controls by default on the top of the window.
+![image](https://user-images.githubusercontent.com/40712699/114492148-a3725e00-9c20-11eb-8a04-c70acc13601b.png)
+
+
 ### Remote control API
 The remote control API is a [SOAP](https://en.wikipedia.org/wiki/SOAP) web service to allow another software to remote control the playback. This will require some understanding in actual programming and may be used as you wish 😏
 
