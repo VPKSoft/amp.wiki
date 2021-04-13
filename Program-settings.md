@@ -55,6 +55,6 @@ If the value is set and the song contains no album image the album image display
 ## Remote control
 
 ### Remote control API
-The remote control API is a [SOAP](https://en.wikipedia.org/wiki/SOAP) web service to allow another software to remote control the playback. This will require some understanding in actual programming and may be used as you wish 😏
+The remote control API is a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) web service to allow another software to remote control the playback. This will require some understanding in actual programming and may be used as you wish 😏
 
 **That is all for the settings for now...**
