@@ -1,7 +1,7 @@
 # Keep it simple
 *The program settings are kept quit simple and minimal as possible. The main settings window with both tabs:*
 
-![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/settings_1.jpg) 
+![image](https://user-images.githubusercontent.com/40712699/114491537-71143100-9c1f-11eb-9d4c-4a15b418005c.png)
 ![](https://raw.githubusercontent.com/VPKSoft/Wiki/master/amp%23/Images/settings_2.jpg)
 
 ## Main
