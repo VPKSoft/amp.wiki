@@ -1,1 +1,0 @@
-[The RESTful API documentation](https://app.swaggerhub.com/apis-docs/V5849/amp-api/1.0.0)
